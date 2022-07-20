@@ -22,3 +22,24 @@ The Gilded Netherite Leggings:
 The Gilded Netherite Boots:
 
 ![image](https://user-images.githubusercontent.com/107345776/179984510-8bb61265-8c8e-4dac-9256-1773a354da4d.png)
+
+The Gilded Netherite Sword:
+
+![image](https://user-images.githubusercontent.com/107345776/179984707-9efacb4c-c6fa-46b9-b10d-3e7359bcaf27.png)
+
+The Gilded Netherite Pickaxe:
+
+![image](https://user-images.githubusercontent.com/107345776/179984823-e0b1e88f-a935-4724-a51f-9d67d7c9dfa8.png)
+
+The Gilded Netherite Axe:
+
+![image](https://user-images.githubusercontent.com/107345776/179984864-4229d0b3-768a-425c-acd0-2e8e6e2417f2.png)
+
+The Gilded Netherite Shovel:
+
+![image](https://user-images.githubusercontent.com/107345776/179984911-142200d3-43cd-4f0c-a2b0-1881d79742bd.png)
+
+The Gilded Netherite Hoe:
+
+![image](https://user-images.githubusercontent.com/107345776/179984947-0ad3eeca-24e7-488e-9e97-8ac1669b5390.png)
+
