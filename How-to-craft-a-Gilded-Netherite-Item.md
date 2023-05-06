@@ -1,5 +1,3 @@
-How to craft a Gilded Netherite Item
-
 It is really simple.
 
 You need to trade with a Piglin.
